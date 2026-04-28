@@ -1,0 +1,39 @@
+# ─── Gradle ─────────────────────────────────
+.gradle/
+build/
+/build
+**/build/
+
+# ─── Android Studio / IntelliJ ──────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ─── Configuración local del PC ─────────────
+local.properties
+
+# ─── Archivos compilados ────────────────────
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# ─── Logs ───────────────────────────────────
+*.log
+
+# ─── Secretos (nunca subir) ─────────────────
+google-services.json
+keystore.properties
+*.jks
+*.keystore
+
+# ─── Sistema operativo ──────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
